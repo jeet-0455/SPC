@@ -1,2 +1,0 @@
-Aim:
-Create a program to check whether a number is Armstrong or not using for loop.

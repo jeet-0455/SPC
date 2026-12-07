@@ -1,2 +1,0 @@
-Aim:
-Write a program to print star pyramid patterns (a) half pyramid and (b) full pyramid.

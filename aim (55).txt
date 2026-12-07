@@ -1,0 +1,2 @@
+Aim:
+Implement a C program to store the information of five employees using both concepts i.e. array of structure and array within structure.

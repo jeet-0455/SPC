@@ -1,2 +1,0 @@
-Aim:
-Create a program to add two distances in inch and feet using the concept of structures.

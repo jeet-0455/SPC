@@ -1,2 +1,0 @@
-Aim:
-Write a program to display prime numbers between intervals using a function.

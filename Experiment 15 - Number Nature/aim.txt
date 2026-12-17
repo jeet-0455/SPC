@@ -1,0 +1,2 @@
+Aim:
+(ii) To check whether a number is positive, negative or zero.
